@@ -1,0 +1,11 @@
+{application, mindmesh,
+ [{description, "A distributed brainstorming application"},
+  {vsn, "0.1.0"},
+  {registered, [mindmesh_server]},
+  {applications,
+   [kernel,
+    stdlib
+   ]},
+  {env,[]},
+  {modules, []} % rebar3 will populate this
+ ]}.
